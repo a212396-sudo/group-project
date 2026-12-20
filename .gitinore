@@ -1,0 +1,26 @@
+# Secrets & env
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Airflow & dbt
+airflow/logs/
+dbt/target/
+dbt/dbt_packages/
+logs/
+
+# Data & database dumps
+*.csv
+*.parquet
+*.sqlite
+*.db
+data/raw/
