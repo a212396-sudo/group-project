@@ -24,3 +24,4 @@ logs/
 *.sqlite
 *.db
 data/raw/
+data/lake/
