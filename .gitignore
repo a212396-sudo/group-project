@@ -1,4 +1,4 @@
-# Secrets & env
+# Secrets & env (including PII_SALT)
 .env
 .env.*
 !.env.example
@@ -18,7 +18,7 @@ dbt/target/
 dbt/dbt_packages/
 logs/
 
-# Data & database dumps
+# Data, database dumps & sensitive data (PDPA 2010 compliance)
 *.csv
 *.parquet
 *.sqlite
