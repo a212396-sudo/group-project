@@ -1,7 +1,7 @@
 {
   "name": "city-care",
   "image": "mcr.microsoft.com/devcontainers/python:3.11",
-  "features": { "ghcr.io/devcontainers/features/docker-in-docker:2": {} },
+  "features": { "ghcr.io/devcontainers/features/docker-in-docker:2": { "moby": false } },
   "forwardPorts": [8080, 8501, 9001],
   "postCreateCommand": "pip install -r requirements-dashboard.txt && cp -n .env.example .env"
 }
