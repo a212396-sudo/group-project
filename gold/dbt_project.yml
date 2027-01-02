@@ -1,0 +1,7 @@
+name: city_care
+version: "1.0.0"
+profile: city_care
+model-paths: ["models"]
+models:
+  city_care:
+    +materialized: table
