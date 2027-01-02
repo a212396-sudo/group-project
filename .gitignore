@@ -25,3 +25,9 @@ logs/
 *.db
 data/raw/
 data/lake/
+
+!eval/*.csv
+.vs/
+gold/target/
+gold/logs/
+gold/.user.yml

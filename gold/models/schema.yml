@@ -1,0 +1,44 @@
+version: 2
+models:
+  - name: dim_person
+    columns:
+      - { name: person_key, tests: [unique, not_null] }
+  - name: dim_location
+    columns:
+      - { name: location_key, tests: [unique, not_null] }
+  - name: dim_date
+    columns:
+      - { name: date_day, tests: [unique, not_null] }
+  - name: dim_lab_group
+    columns:
+      - { name: lab_group_key, tests: [unique, not_null] }
+  - name: dim_topic
+    columns:
+      - { name: topic, tests: [unique, not_null] }
+  - name: fct_lab_results
+    columns:
+      - { name: patient_key, tests: [unique, not_null] }
+      - name: lab_group_key
+        tests:
+          - relationships: { to: "ref('dim_lab_group')", field: lab_group_key }
+      - name: risk_status
+        tests:
+          - accepted_values: { values: [NORMAL, ABNORMAL, CRITICAL] }
+  - name: fct_interactions
+    columns:
+      - { name: interaction_id, tests: [unique, not_null] }
+      - name: person_key
+        tests:
+          - relationships: { to: "ref('dim_person')", field: person_key }
+      - name: location_key
+        tests:
+          - relationships: { to: "ref('dim_location')", field: location_key }
+      - name: date_day
+        tests:
+          - relationships: { to: "ref('dim_date')", field: date_day }
+  - name: fct_adverse_events
+    columns:
+      - { name: event_id, tests: [unique, not_null] }
+      - name: topic
+        tests:
+          - relationships: { to: "ref('dim_topic')", field: topic }

@@ -1,0 +1,41 @@
+event_id,reaction_text,manual_tag
+18692830,"condition aggravated, thrombocytopenia, vaccination complication",red_cell
+18693217,"bronchitis chronic, contraindicated product administered, contrast media allergy, drug hypersensitivity, drug ineffective, drug intolerance, herpes zoster, hypertension, infusion related reaction, joint swelling, nausea, obliterative bronchiolitis, off label use, pain, psoriasis, pyrexia, rash, rheumatoid arthritis, thrombocytopenia, treatment failure, upper respiratory tract infection, vomiting",platelet_bleeding
+18697804,"dyspnoea, fatigue, thrombocytopenia",platelet_bleeding
+18764911,"covid-19, haemoglobin decreased, neutropenia, psychotic symptom, schizophrenia, thrombocytopenia, white blood cell count decreased",white_cell_infection
+18733984,"joint destruction, leukopenia, neutropenia, rheumatoid factor positive, rheumatoid nodule, therapeutic product effect decreased",white_cell_infection
+18696171,"differential white blood cell count abnormal, haemoglobin decreased, leukocytosis, thrombocytopenia",platelet_bleeding
+18717536,"agranulocytosis, thrombocytopenia",platelet_bleeding
+18702151,"blood creatinine increased, cd4 lymphocytes decreased, cd8 lymphocytes decreased, gamma-glutamyltransferase increased, haematocrit increased, leukopenia, lymphocyte morphology abnormal, monocyte count increased, platelet count increased",white_cell_infection
+18728538,"leukopenia, neutropenia, white blood cell count decreased",white_cell_infection
+18750962,"anaemia, bronchial haemorrhage, deep vein thrombosis, embolism, female genital tract fistula, fistula, hypertension, intentional product use issue, leukopenia, neuropathy peripheral, neutropenia, off label use, proteinuria, pulmonary embolism, thrombocytopenia",red_cell
+18699613,"anaemia, febrile neutropenia, mucosal inflammation, neutropenia, off label use, thrombocytopenia",red_cell
+18761744,"pneumatosis intestinalis, thrombocytopenia",platelet_bleeding
+18750710,leukopenia,white_cell_infection
+18756214,"leukopenia, mucosal inflammation, neutropenia, pyrexia, sepsis",white_cell_infection
+18757651,"contusion, covid-19, drug ineffective, gene mutation, injury, jugular vein thrombosis, thrombocytopenia",platelet_bleeding
+18715168,"platelet count decreased, thrombocytopenia",platelet_bleeding
+18696214,"anaemia, depressed level of consciousness, iron overload, thrombocytopenia",red_cell
+18731986,"differential white blood cell count abnormal, eosinophilia, hydronephrosis, leukocytosis, lymphoma, neutrophil count decreased, neutrophilia, off label use, thrombocytopenia, white blood cell count decreased",white_cell_infection
+18731332,"back pain, cytomegalovirus test positive, gastrointestinal disorder, hiatus hernia, leukopenia, nocturia, off label use, overweight, sleep apnoea syndrome, spirometry abnormal, weight increased",white_cell_infection
+18694383,thrombocytopenia,platelet_bleeding
+18721403,"chronic myeloid leukaemia, decreased immune responsiveness, malignant neoplasm progression, nausea, platelet count decreased, somnolence, thrombocytopenia",platelet_bleeding
+18767174,"febrile neutropenia, haematotoxicity, leukopenia, liver disorder, thrombocytopenia, tumour lysis syndrome",white_cell_infection
+18711168,"agranulocytosis, leukopenia",white_cell_infection
+18693278,"drug intolerance, epistaxis, thrombocytopenia",platelet_bleeding
+18706734,"anaemia, diarrhoea, mucosal inflammation, neutropenia, palmar-plantar erythrodysaesthesia syndrome, thrombocytopenia",red_cell
+18732146,"clostridium difficile infection, colitis, constipation, decreased appetite, dehydration, diarrhoea, dysgeusia, fatigue, haematochezia, migraine, myalgia, platelet count decreased, pyrexia, thrombocytopenia, vomiting",platelet_bleeding
+18700920,thrombocytopenia,platelet_bleeding
+18731196,"epistaxis, immune thrombocytopenia",platelet_bleeding
+18704415,"haematemesis, thrombocytopenia",platelet_bleeding
+18705491,"gastrointestinal haemorrhage, leukopenia, mucosal haemorrhage, mucosal inflammation, neutropenia, off label use, pyrexia, sepsis",white_cell_infection
+18766046,"ischaemic stroke, thrombocytopenia",platelet_bleeding
+18695971,thrombocytopenia,platelet_bleeding
+18715706,immune thrombocytopenia,platelet_bleeding
+18731073,"asymptomatic covid-19, thrombocytopenia",platelet_bleeding
+18728000,"alanine aminotransferase increased, blood creatinine increased, carpal tunnel syndrome, leukopenia, metastases to liver, nasopharyngitis, neutropenia, renal failure",white_cell_infection
+18741585,"anaemia, covid-19, general physical health deterioration, pain, pyrexia, thrombocytopenia",platelet_bleeding
+18755842,"acute kidney injury, anuria, haemolytic anaemia, pigment nephropathy, thrombocytopenia",platelet_bleeding
+18693858,"duodenal ulcer perforation, leukopenia, thrombocytopenia",platelet_bleeding
+18740378,heparin-induced thrombocytopenia,platelet_bleeding
+18751120,"anaemia, benign prostatic hyperplasia, glaucoma, glycosylated haemoglobin increased, thrombocytopenia, tinea pedis",platelet_bleeding
